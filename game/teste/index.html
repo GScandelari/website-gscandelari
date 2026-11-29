@@ -8,11 +8,13 @@
   <title>Binary Switch — Teste antecipado</title>
   <style>
     :root {
-      --bg: #F4F7F2; --fg: #12241B; --muted: #4D6157; --line: #CCD8CF; --accent: #14533C; --btn-fg: #F4F7F2;
+      --bg: #F4F7F2; --fg: #12241B; --muted: #4D6157; --line: #CCD8CF; --accent: #14533C; --btn-fg: #F4F7F2; --chip: #E3EBE5;
+      --phone: #1F2A25; --screen: #FFFFFF; --row: #F1F4F2; --sfg: #16201B; --smuted: #5E6B64; --sline: #DDE3DF; --sbtn: #1F6B4A;
       color-scheme: light;
     }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #0B2A1F; --fg: #E4EDE6; --muted: #A2B9AC; --line: #24523F; --accent: #8FD1A9; --btn-fg: #0B2A1F; color-scheme: dark; }
+      :root { --bg: #0B2A1F; --fg: #E4EDE6; --muted: #A2B9AC; --line: #24523F; --accent: #8FD1A9; --btn-fg: #0B2A1F; color-scheme: dark; --chip: #163B2C;
+        --phone: #050C09; --screen: #1B1F1D; --row: #262B28; --sfg: #EEF2EF; --smuted: #A7B1AB; --sline: #39403C; --sbtn: #8FD1A9; }
     }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -30,6 +32,32 @@
     li { margin: 6px 0; }
     .box { border: 1px solid var(--line); border-radius: 10px; padding: 4px 16px; margin: 16px 0; }
     footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+    .steps { list-style: none; padding: 0; counter-reset: st; }
+    .steps > li { counter-increment: st; border-top: 1px solid var(--line); padding: 16px 0; margin: 0; }
+    .steps > li:first-child { border-top: 0; }
+    .steps h3 { font-size: 17px; margin: 0 0 6px; }
+    .steps h3::before { content: counter(st) ". "; color: var(--accent); }
+    .steps p { margin: 6px 0; }
+    .path { font-size: 15px; background: var(--chip); border-radius: 6px; padding: 2px 6px; }
+    figure { margin: 14px auto 4px; max-width: 230px; text-align: center; }
+    figure svg { width: 100%; height: auto; display: block; }
+    figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+    .tip { color: var(--muted); font-size: 15px; }
+    .ph-frame { fill: var(--phone); }
+    .ph-screen, .ph-card { fill: var(--screen); }
+    .ph-dim { fill: #000; opacity: .45; }
+    .ph-row { fill: var(--row); }
+    .ph-t { fill: var(--sfg); font: 600 12px system-ui, sans-serif; }
+    .ph-s { fill: var(--smuted); font: 11px system-ui, sans-serif; }
+    .ph-h { fill: var(--sfg); font: 700 15px system-ui, sans-serif; }
+    .ph-line { fill: var(--sline); }
+    .ph-hl { fill: none; stroke: #E8A33D; stroke-width: 3; }
+    .ph-tap { fill: #E8A33D; opacity: .35; }
+    .ph-tap2 { fill: #E8A33D; }
+    .tg-off { fill: #9AA39E; }
+    .tg-on { fill: #2E7D5B; }
+    .tg-k { fill: #fff; }
+    .ph-btn { fill: var(--sbtn); font: 700 12px system-ui, sans-serif; }
   </style>
 </head>
 <body>
@@ -43,13 +71,39 @@
   <p class="cta-note">Você informa o e-mail e recebe o convite. Só para Android.</p>
 
   <h2>Como instalar</h2>
-  <ol>
-    <li>Toque em <strong>Quero testar</strong> e informe o e-mail da conta Google que você usa no celular.</li>
-    <li>Abra o convite que chega nesse e-mail, <strong>pelo celular</strong>, e aceite.</li>
-    <li>Siga as instruções na tela para baixar o app. Talvez apareça a sugestão de instalar o <strong>App Tester</strong>, do Firebase, que avisa quando sai versão nova.</li>
-    <li>O Android vai pedir permissão para instalar apps fora da Play Store. Autorize para o navegador ou para o App Tester.</li>
-    <li>Se o Play Protect mostrar um aviso de app desconhecido, toque em <strong>Mais detalhes → Instalar mesmo assim</strong>. Ele aparece porque o jogo ainda não passou pela loja.</li>
+  <p>O jogo vem como um arquivo APK, fora da Play Store. O Android bloqueia esse tipo de instalação por padrão, então você precisa liberar uma vez. Leva uns 2 minutos.</p>
+
+  <ol class="steps">
+    <li>
+      <h3>Peça o convite</h3>
+      <p>Toque em <strong>Quero testar</strong> e informe o e-mail da conta Google que você usa no celular. Abra o convite que chega nesse e-mail <strong>pelo celular</strong> e aceite.</p>
+    </li>
+    <li>
+      <h3>Samsung: desligue o Bloqueador automático</h3>
+      <p>Nos Samsung mais novos (One UI 6 ou superior), o Bloqueador automático impede qualquer instalação fora da loja, e a opção do passo 4 nem aparece. Desligue antes de baixar:</p>
+      <p><span class="path">Configurações → Segurança e privacidade → Bloqueador automático</span> e desligue a chave.</p>
+      <figure><svg viewBox="0 0 220 400" role="img" aria-hidden="true"><rect class="ph-frame" x="4" y="4" width="212" height="392" rx="26"/><rect class="ph-screen" x="14" y="16" width="192" height="368" rx="16"/><text class="ph-s" x="26" y="36">12:00</text><text class="ph-h" x="26" y="74" style="font-size:13px">&#8592;  Bloqueador automático</text><rect class="ph-line" x="26" y="92" width="160" height="6" rx="3"/><rect class="ph-line" x="26" y="104" width="130" height="6" rx="3"/><rect class="ph-row" x="22" y="126" width="176" height="52" rx="12"/><text class="ph-t" x="36" y="157">Desativado</text><rect class="tg-off" x="148" y="142" width="38" height="20" rx="10"/><circle class="tg-k" cx="158" cy="152" r="7"/><rect class="ph-hl" x="19" y="123" width="182" height="58" rx="14"/><circle class="ph-tap" cx="167" cy="152" r="18"/><circle class="ph-tap2" cx="167" cy="152" r="6"/><rect class="ph-row" x="22" y="194" width="176" height="44" rx="12"/><rect class="ph-line" x="36" y="208" width="110" height="6" rx="3"/><rect class="ph-line" x="36" y="220" width="80" height="6" rx="3"/><rect class="ph-row" x="22" y="248" width="176" height="44" rx="12"/><rect class="ph-line" x="36" y="262" width="120" height="6" rx="3"/><rect class="ph-line" x="36" y="274" width="70" height="6" rx="3"/></svg><figcaption>Ilustração. A tela muda um pouco conforme o modelo.</figcaption></figure>
+      <p class="tip">Se o celular não for Samsung, pule este passo. Dá para religar depois de instalar, mas aí é preciso desligar de novo a cada versão nova.</p>
+    </li>
+    <li>
+      <h3>Baixe o jogo</h3>
+      <p>Siga o convite para baixar. Talvez apareça a sugestão de instalar o <strong>App Tester</strong>, do Firebase. Vale a pena: ele avisa quando sai versão nova.</p>
+    </li>
+    <li>
+      <h3>Permita instalar desta fonte</h3>
+      <p>Ao abrir o arquivo, o Android avisa que não pode instalar apps desconhecidos. Toque em <strong>Configurações</strong>.</p>
+      <figure><svg viewBox="0 0 220 400" role="img" aria-hidden="true"><rect class="ph-frame" x="4" y="4" width="212" height="392" rx="26"/><rect class="ph-screen" x="14" y="16" width="192" height="368" rx="16"/><rect class="ph-line" x="26" y="60" width="150" height="8" rx="4"/><rect class="ph-line" x="26" y="80" width="120" height="8" rx="4"/><rect class="ph-dim" x="14" y="16" width="192" height="368" rx="16"/><rect class="ph-card" x="24" y="230" width="172" height="140" rx="16"/><text class="ph-s" x="38" y="258">Por segurança, o celular</text><text class="ph-s" x="38" y="274">não pode instalar apps</text><text class="ph-s" x="38" y="290">desconhecidos desta fonte.</text><text class="ph-btn" x="40" y="345">Cancelar</text><text class="ph-btn" x="110" y="345">Configurações</text><rect class="ph-hl" x="102" y="326" width="90" height="28" rx="8"/></svg><figcaption>Ilustração. A tela muda um pouco conforme o modelo.</figcaption></figure>
+      <p>Ligue <strong>Permitir desta fonte</strong> para o app que está fazendo a instalação (App Tester ou o navegador) e volte.</p>
+      <figure><svg viewBox="0 0 220 400" role="img" aria-hidden="true"><rect class="ph-frame" x="4" y="4" width="212" height="392" rx="26"/><rect class="ph-screen" x="14" y="16" width="192" height="368" rx="16"/><text class="ph-s" x="26" y="36">12:00</text><text class="ph-h" x="26" y="74">&#8592;  Apps desconhecidos</text><rect class="ph-row" x="22" y="96" width="176" height="44" rx="12"/><circle class="tg-on" cx="44" cy="118" r="11"/><text class="ph-t" x="64" y="122">App Tester</text><rect class="ph-row" x="22" y="156" width="176" height="52" rx="12"/><text class="ph-t" x="36" y="187">Permitir desta fonte</text><rect class="tg-on" x="152" y="172" width="38" height="20" rx="10"/><circle class="tg-k" cx="180" cy="182" r="7"/><rect class="ph-hl" x="19" y="153" width="182" height="58" rx="14"/><circle class="ph-tap" cx="171" cy="182" r="18"/><circle class="ph-tap2" cx="171" cy="182" r="6"/><rect class="ph-line" x="26" y="226" width="160" height="6" rx="3"/><rect class="ph-line" x="26" y="238" width="140" height="6" rx="3"/></svg><figcaption>Ilustração. A tela muda um pouco conforme o modelo.</figcaption></figure>
+    </li>
+    <li>
+      <h3>Passe pelo aviso do Play Protect</h3>
+      <p>O Play Protect avisa que não conhece o app, porque o jogo ainda não passou pela loja. Toque em <strong>Mais detalhes</strong> e depois em <strong>Instalar mesmo assim</strong>.</p>
+      <figure><svg viewBox="0 0 220 400" role="img" aria-hidden="true"><rect class="ph-frame" x="4" y="4" width="212" height="392" rx="26"/><rect class="ph-screen" x="14" y="16" width="192" height="368" rx="16"/><rect class="ph-dim" x="14" y="16" width="192" height="368" rx="16"/><rect class="ph-card" x="24" y="150" width="172" height="200" rx="16"/><text class="ph-h" x="38" y="180">Play Protect</text><text class="ph-s" x="38" y="202">App desconhecido para</text><text class="ph-s" x="38" y="218">o Play Protect.</text><text class="ph-btn" x="38" y="252">Mais detalhes &#9662;</text><text class="ph-btn" x="38" y="296">Instalar mesmo assim</text><rect class="ph-hl" x="30" y="277" width="160" height="28" rx="8"/><text class="ph-btn" x="160" y="334">OK</text></svg><figcaption>Ilustração. A tela muda um pouco conforme o modelo.</figcaption></figure>
+    </li>
   </ol>
+
+  <p class="tip">Não é preciso ativar o modo desenvolvedor. Ele não muda nada na instalação e deixa o celular menos protegido.</p>
 
   <div class="box">
     <h2>Bom saber</h2>
