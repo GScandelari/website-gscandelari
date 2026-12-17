@@ -7,6 +7,21 @@
   <meta name="description" content="CMS próprio construído por Guilherme Scandelari para o blog do gscandelari.com.br: API em Node.js/Express com Firebase, e um painel administrativo completo, pensado para ser reaproveitado em outros sites." data-i18n-content="meta.cms.description" />
   <meta name="keywords" content="CMS, Node.js, Firebase, Firestore, Cloud Functions, sistema de blog, API REST" data-i18n-content="meta.cms.keywords" />
 
+  <link rel="canonical" href="https://gscandelari.com.br/cms" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gscandelari.com.br/cms" />
+  <meta property="og:site_name" content="Guilherme Scandelari" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="CMS do Blog | Guilherme Scandelari" />
+  <meta property="og:description" content="CMS próprio construído por Guilherme Scandelari para o blog do gscandelari.com.br: API em Node.js/Express com Firebase, e um painel administrativo completo, pensado para ser reaproveitado em outros sites." />
+  <meta property="og:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CMS do Blog | Guilherme Scandelari" />
+  <meta name="twitter:description" content="CMS próprio construído por Guilherme Scandelari para o blog do gscandelari.com.br: API em Node.js/Express com Firebase, e um painel administrativo completo, pensado para ser reaproveitado em outros sites." />
+  <meta name="twitter:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1G1Q9SPLJQ"></script>
   <script>
@@ -17,18 +32,20 @@
   </script>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon/android-chrome-512x512.png">
-  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon/android-chrome-512x512.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
 
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="/css/tailwind.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     html { scroll-behavior: smooth; }
@@ -73,7 +90,7 @@
       width: 80%;
       max-width: 800px;
       height: 80%;
-      background-image: url('imgs/logo.png');
+      background-image: url('/imgs/logo.webp');
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;
@@ -109,21 +126,21 @@
   <!-- ── NAVBAR ─────────────────────────────────────────────── -->
   <nav class="fixed top-0 inset-x-0 z-50 bg-gray-950/80 backdrop-blur border-b border-white/5">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-semibold tracking-tight text-white hover:text-blue-400 transition-colors">
+      <a href="/" class="font-semibold tracking-tight text-white hover:text-blue-400 transition-colors">
         GScandelari
       </a>
       <div class="hidden sm:flex items-center gap-6 text-sm text-gray-400">
-        <a href="index.html#sobre" class="nav-link hover:text-white transition-colors" data-i18n="nav.about">Sobre</a>
-        <a href="index.html#servicos" class="nav-link hover:text-white transition-colors" data-i18n="nav.services">Serviços</a>
-        <a href="carreira.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
-        <a href="formacao.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
-        <a href="index.html#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
-        <a href="/blog/" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
-        <a href="index.html#contato" class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
+        <a href="/#sobre" class="nav-link hover:text-white transition-colors" data-i18n="nav.about">Sobre</a>
+        <a href="/#servicos" class="nav-link hover:text-white transition-colors" data-i18n="nav.services">Serviços</a>
+        <a href="/carreira" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
+        <a href="/formacao" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
+        <a href="/#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
+        <a href="/blog" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
+        <a href="/#contato" class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
       </div>
       <div class="flex items-center gap-3">
         <button id="lang-toggle" class="text-xs font-semibold text-gray-400 hover:text-white transition-colors border border-white/10 hover:border-white/20 px-2.5 py-1 rounded-md">EN</button>
-        <a href="index.html#contato"
+        <a href="/#contato"
            class="text-sm bg-blue-600 hover:bg-blue-500 transition-colors px-4 py-2 rounded-lg font-medium"
            data-i18n="nav.cta">
           Fale comigo
@@ -177,7 +194,7 @@
   <section class="py-12 border-t border-white/5">
     <div class="max-w-4xl mx-auto px-6">
       <h2 class="text-2xl font-bold mb-2" data-i18n="cms.architecture.heading">Arquitetura</h2>
-      <p class="text-gray-500 mb-8 text-sm" data-i18n="cms.architecture.subtitle">Dois repositórios, cada um com uma responsabilidade clara.</p>
+      <p class="text-gray-400 mb-8 text-sm" data-i18n="cms.architecture.subtitle">Dois repositórios, cada um com uma responsabilidade clara.</p>
 
       <div class="grid sm:grid-cols-2 gap-6">
         <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
@@ -226,32 +243,32 @@
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-eye text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.preview.title">Preview em tempo real</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.preview.desc">Tela dividida: editor de um lado, preview ao vivo do outro, atualizado a cada alteração.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.preview.desc">Tela dividida: editor de um lado, preview ao vivo do outro, atualizado a cada alteração.</p>
         </div>
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-clock text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.schedule.title">Agendamento de posts</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.schedule.desc">Defina uma data e o post é publicado sozinho, sem precisar estar online na hora.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.schedule.desc">Defina uma data e o post é publicado sozinho, sem precisar estar online na hora.</p>
         </div>
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-images text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.images.title">Biblioteca de imagens</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.images.desc">Envie, reaproveite e exclua imagens, com aviso quando uma imagem ainda está em uso em algum post.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.images.desc">Envie, reaproveite e exclua imagens, com aviso quando uma imagem ainda está em uso em algum post.</p>
         </div>
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-magnifying-glass text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.search.title">Busca e visão geral</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.search.desc">Painel com totais por status, e filtros por título, tag, status e data de publicação.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.search.desc">Painel com totais por status, e filtros por título, tag, status e data de publicação.</p>
         </div>
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-shield-halved text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.security.title">Segurança de sessão</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.security.desc">Sessão única por dispositivo e desconexão automática por inatividade.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.security.desc">Sessão única por dispositivo e desconexão automática por inatividade.</p>
         </div>
         <div class="bg-white/3 border border-white/8 rounded-xl p-5">
           <i class="fas fa-clock-rotate-left text-blue-400 mb-3"></i>
           <h3 class="font-semibold text-white text-sm mb-1" data-i18n="cms.features.recovery.title">Recuperação de rascunho</h3>
-          <p class="text-gray-500 text-xs leading-relaxed" data-i18n="cms.features.recovery.desc">Trabalho em andamento fica salvo automaticamente, mesmo se a sessão for interrompida.</p>
+          <p class="text-gray-400 text-xs leading-relaxed" data-i18n="cms.features.recovery.desc">Trabalho em andamento fica salvo automaticamente, mesmo se a sessão for interrompida.</p>
         </div>
       </div>
     </div>
@@ -261,7 +278,7 @@
   <section class="py-12 border-t border-white/5">
     <div class="max-w-4xl mx-auto px-6">
       <h2 class="text-2xl font-bold mb-2" data-i18n="cms.reuse.heading">Como reaproveitar em outro site</h2>
-      <p class="text-gray-500 mb-8 text-sm" data-i18n="cms.reuse.subtitle">Nada disso exige mudar código, só configurar.</p>
+      <p class="text-gray-400 mb-8 text-sm" data-i18n="cms.reuse.subtitle">Nada disso exige mudar código, só configurar.</p>
 
       <div class="space-y-5">
         <div class="flex gap-4">
@@ -301,7 +318,7 @@
   <section class="py-16 border-t border-white/5">
     <div class="max-w-4xl mx-auto px-6 text-center">
       <h2 class="text-2xl font-bold mb-3" data-i18n="cms.links.heading">Ver o código, ou o resultado no ar</h2>
-      <p class="text-gray-500 mb-8 text-sm max-w-xl mx-auto" data-i18n="cms.links.desc">
+      <p class="text-gray-400 mb-8 text-sm max-w-xl mx-auto" data-i18n="cms.links.desc">
         O código dos dois repositórios é público. E o blog que você está lendo agora é o
         próprio resultado deste CMS em produção.
       </p>
@@ -314,7 +331,7 @@
            class="inline-flex items-center gap-2 text-sm border border-white/10 hover:border-white/20 transition-all px-5 py-3 rounded-xl">
           <i class="fab fa-github"></i> <span data-i18n="cms.links.frontend">Repositório do painel</span>
         </a>
-        <a href="/blog/"
+        <a href="/blog"
            class="inline-flex items-center gap-2 text-sm border border-white/10 hover:border-white/20 transition-all px-5 py-3 rounded-xl">
           <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="cms.links.blog">Ver o blog em produção</span>
         </a>
@@ -325,18 +342,18 @@
   <!-- ── FOOTER ─────────────────────────────────────────────── -->
   <footer class="border-t border-white/5 py-8">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span class="text-gray-600 text-sm" data-i18n="footer.rights.short">
-        © 2026 Guilherme Scandelari. Todos os direitos reservados.
+      <span class="text-gray-400 text-sm" data-i18n="footer.rights.short">
+        © 2026 GScandelari Dev &amp; Systems Ltda. Todos os direitos reservados.
       </span>
-      <div class="flex items-center gap-5 text-gray-600">
+      <div class="flex items-center gap-5 text-gray-400">
         <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
-           class="hover:text-white transition-colors text-lg"><i class="fab fa-github"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fab fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a>
         <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
-           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin"></i></a>
+           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a>
         <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
-           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp"></i></a>
+           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp" aria-hidden="true"></i><span class="sr-only">WhatsApp</span></a>
         <a href="mailto:scandelari.guilherme@hotmail.com"
-           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a>
       </div>
     </div>
   </footer>

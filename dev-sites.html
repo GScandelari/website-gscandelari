@@ -3,9 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n="page.devsites.title">Sites Desenvolvidos | Guilherme Scandelari</title>
-  <meta name="description" content="Sites profissionais desenvolvidos por Guilherme Scandelari para especialistas de alta performance, com uso de IA para agilizar entregas sem abrir mão da qualidade." data-i18n-content="meta.devsites.description" />
-  <meta name="keywords" content="desenvolvimento de sites, sites para clínicas, landing page profissional, Tailwind CSS, sites com IA" data-i18n-content="meta.devsites.keywords" />
+  <title data-i18n="page.devsites.title">Landing pages para o mercado de harmonização | GScandelari Dev &amp; Systems</title>
+  <meta name="description" content="Portfólio de landing pages que Guilherme Scandelari, da GScandelari Dev &amp; Systems, desenvolveu para profissionais do mercado de harmonização (HOF), com SEO e design responsivo." data-i18n-content="meta.devsites.description" />
+  <meta name="keywords" content="landing page para HOF, site para harmonização orofacial, landing page profissional, SEO, GScandelari Dev &amp; Systems" data-i18n-content="meta.devsites.keywords" />
+
+  <link rel="canonical" href="https://gscandelari.com.br/dev-sites" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gscandelari.com.br/dev-sites" />
+  <meta property="og:site_name" content="Guilherme Scandelari" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Landing pages para o mercado de harmonização | GScandelari Dev &amp; Systems" />
+  <meta property="og:description" content="Portfólio de landing pages que Guilherme Scandelari, da GScandelari Dev &amp; Systems, desenvolveu para profissionais do mercado de harmonização (HOF), com SEO e design responsivo." />
+  <meta property="og:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Landing pages para o mercado de harmonização | GScandelari Dev &amp; Systems" />
+  <meta name="twitter:description" content="Portfólio de landing pages que Guilherme Scandelari, da GScandelari Dev &amp; Systems, desenvolveu para profissionais do mercado de harmonização (HOF), com SEO e design responsivo." />
+  <meta name="twitter:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1G1Q9SPLJQ"></script>
@@ -17,18 +32,20 @@
   </script>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon/android-chrome-512x512.png">
-  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon/android-chrome-512x512.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
 
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="/css/tailwind.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     html { scroll-behavior: smooth; }
@@ -73,7 +90,7 @@
       width: 80%;
       max-width: 800px;
       height: 80%;
-      background-image: url('imgs/logo.png');
+      background-image: url('/imgs/logo.webp');
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;
@@ -94,21 +111,21 @@
   <!-- ── NAVBAR ─────────────────────────────────────────────── -->
   <nav class="fixed top-0 inset-x-0 z-50 bg-gray-950/80 backdrop-blur border-b border-white/5">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-semibold tracking-tight text-white hover:text-blue-400 transition-colors">
+      <a href="/" class="font-semibold tracking-tight text-white hover:text-blue-400 transition-colors">
         GScandelari
       </a>
       <div class="hidden sm:flex items-center gap-6 text-sm text-gray-400">
-        <a href="index.html#sobre" class="nav-link hover:text-white transition-colors" data-i18n="nav.about">Sobre</a>
-        <a href="index.html#servicos" class="nav-link hover:text-white transition-colors" data-i18n="nav.services">Serviços</a>
-        <a href="carreira.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
-        <a href="formacao.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
-        <a href="index.html#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
-        <a href="/blog/" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
-        <a href="index.html#contato" class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
+        <a href="/#sobre" class="nav-link hover:text-white transition-colors" data-i18n="nav.about">Sobre</a>
+        <a href="/#servicos" class="nav-link hover:text-white transition-colors" data-i18n="nav.services">Serviços</a>
+        <a href="/carreira" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
+        <a href="/formacao" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
+        <a href="/#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
+        <a href="/blog" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
+        <a href="/#contato" class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
       </div>
       <div class="flex items-center gap-3">
         <button id="lang-toggle" class="text-xs font-semibold text-gray-400 hover:text-white transition-colors border border-white/10 hover:border-white/20 px-2.5 py-1 rounded-md">EN</button>
-        <a href="index.html#contato"
+        <a href="/#contato"
            class="text-sm bg-blue-600 hover:bg-blue-500 transition-colors px-4 py-2 rounded-lg font-medium"
            data-i18n="nav.cta">
           Fale comigo
@@ -122,13 +139,13 @@
     <div class="max-w-4xl mx-auto px-6">
       <div class="text-center mb-4">
         <span class="inline-block text-xs font-semibold tracking-widest text-blue-400 uppercase mb-4" data-i18n="devsites.hero.eyebrow">
-          Portfólio de Clientes
+          Portfólio de landing pages
         </span>
         <h1 class="text-4xl lg:text-5xl font-bold mb-6">
-          <span data-i18n="devsites.hero.heading.before">Sites </span><span class="gradient-text" data-i18n="devsites.hero.heading.gradient">Desenvolvidos</span>
+          <span data-i18n="devsites.hero.heading.before">Páginas </span><span class="gradient-text" data-i18n="devsites.hero.heading.gradient">desenvolvidas</span>
         </h1>
         <p class="text-gray-400 text-lg max-w-2xl mx-auto" data-i18n="devsites.hero.desc">
-          Sites profissionais desenvolvidos para especialistas de alta performance,
+          Landing pages que desenvolvi para profissionais do mercado de harmonização (HOF),
           com uso de IA para agilizar entregas sem abrir mão da qualidade.
         </p>
       </div>
@@ -143,11 +160,11 @@
         <!-- Dr. Douglas de Siqueira -->
         <div class="grid md:grid-cols-2 bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
           <div class="relative min-h-[280px] flex items-center justify-center p-6 bg-gray-950/40">
-            <img src="imgs/dev-sites-douglas.jpg" alt="Dr. Douglas de Siqueira" class="w-full h-full object-contain rounded-lg ring-1 ring-white/10 shadow-lg" />
+            <img src="/imgs/dev-sites-douglas.webp" alt="Captura de tela da landing page do Dr. Douglas de Siqueira" width="960" height="600" fetchpriority="high" class="w-full h-full object-contain rounded-lg ring-1 ring-white/10 shadow-lg" />
           </div>
           <div class="p-8 flex flex-col justify-center gap-5">
             <div>
-              <h3 class="text-2xl font-bold text-white mb-1">Dr. Douglas de Siqueira</h3>
+              <h2 class="text-2xl font-bold text-white mb-1">Dr. Douglas de Siqueira</h2>
               <a href="https://drdouglasdesiqueira.com.br/" target="_blank" rel="noopener noreferrer"
                  class="text-sm text-blue-400 hover:text-blue-300 transition-colors inline-flex items-center gap-1">
                 drdouglasdesiqueira.com.br <i class="fas fa-arrow-up-right-from-square text-xs"></i>
@@ -156,21 +173,21 @@
 
             <div class="grid sm:grid-cols-2 gap-4 text-sm">
               <div>
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.type">Tipo de site</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.type">Tipo de site</p>
                 <p class="text-gray-300" data-i18n="devsites.client1.type">Landing page institucional</p>
               </div>
               <div>
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.area">Área de atuação</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.area">Área de atuação</p>
                 <p class="text-gray-300" data-i18n="devsites.client1.area">Harmonização Orofacial: Botox, preenchimento labial, rinomodelação e bioestimuladores</p>
               </div>
               <div class="sm:col-span-2">
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.tech">Tecnologia</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.tech">Tecnologia</p>
                 <p class="text-gray-300" data-i18n="devsites.client1.tech">HTML5, Tailwind CSS, Font Awesome e formulário de agendamento via JotForm</p>
               </div>
             </div>
 
             <div>
-              <p class="text-xs text-gray-500 uppercase tracking-wider mb-2" data-i18n="devsites.label.features">Features</p>
+              <p class="text-xs text-gray-400 uppercase tracking-wider mb-2" data-i18n="devsites.label.features">Features</p>
               <div class="flex flex-wrap gap-2">
                 <span class="text-xs px-2.5 py-1 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20" data-i18n="devsites.client1.feature1">Agendamento via WhatsApp</span>
                 <span class="text-xs px-2.5 py-1 bg-cyan-500/10 text-cyan-400 rounded-full border border-cyan-500/20" data-i18n="devsites.client1.feature2">Avaliações de pacientes</span>
@@ -189,11 +206,11 @@
         <!-- Amanda Giraldi Scandelari -->
         <div class="grid md:grid-cols-2 bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
           <div class="relative min-h-[280px] flex items-center justify-center p-6 bg-gray-950/40 md:order-2">
-            <img src="imgs/dev-sites-amanda.jpg" alt="Amanda Giraldi Scandelari" class="w-full h-full object-contain rounded-lg ring-1 ring-white/10 shadow-lg" />
+            <img src="/imgs/dev-sites-amanda.webp" alt="Captura de tela da landing page de Amanda Giraldi Scandelari" width="960" height="600" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg ring-1 ring-white/10 shadow-lg" />
           </div>
           <div class="p-8 flex flex-col justify-center gap-5 md:order-1">
             <div>
-              <h3 class="text-2xl font-bold text-white mb-1">Amanda Giraldi Scandelari</h3>
+              <h2 class="text-2xl font-bold text-white mb-1">Amanda Giraldi Scandelari</h2>
               <a href="https://amandagiraldi.com.br/" target="_blank" rel="noopener noreferrer"
                  class="text-sm text-purple-400 hover:text-purple-300 transition-colors inline-flex items-center gap-1">
                 amandagiraldi.com.br <i class="fas fa-arrow-up-right-from-square text-xs"></i>
@@ -202,21 +219,21 @@
 
             <div class="grid sm:grid-cols-2 gap-4 text-sm">
               <div>
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.type">Tipo de site</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.type">Tipo de site</p>
                 <p class="text-gray-300" data-i18n="devsites.client2.type">Landing page pessoal e institucional</p>
               </div>
               <div>
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.area">Área de atuação</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.area">Área de atuação</p>
                 <p class="text-gray-300" data-i18n="devsites.client2.area">Especialista de Negócios para o mercado de Harmonização Facial e Corporal</p>
               </div>
               <div class="sm:col-span-2">
-                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1" data-i18n="devsites.label.tech">Tecnologia</p>
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1" data-i18n="devsites.label.tech">Tecnologia</p>
                 <p class="text-gray-300" data-i18n="devsites.client2.tech">Astro, com animações de gradiente e design responsivo</p>
               </div>
             </div>
 
             <div>
-              <p class="text-xs text-gray-500 uppercase tracking-wider mb-2" data-i18n="devsites.label.features">Features</p>
+              <p class="text-xs text-gray-400 uppercase tracking-wider mb-2" data-i18n="devsites.label.features">Features</p>
               <div class="flex flex-wrap gap-2">
                 <span class="text-xs px-2.5 py-1 bg-purple-500/10 text-purple-400 rounded-full border border-purple-500/20" data-i18n="devsites.client2.feature1">Timeline de trajetória</span>
                 <span class="text-xs px-2.5 py-1 bg-yellow-500/10 text-yellow-400 rounded-full border border-yellow-500/20" data-i18n="devsites.client2.feature2">Cases e reconhecimentos</span>
@@ -236,21 +253,38 @@
     </div>
   </section>
 
+  <!-- ── CTA ────────────────────────────────────────────────── -->
+  <section class="pb-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="rounded-2xl border border-blue-500/20 bg-gradient-to-br from-blue-900/25 via-gray-950 to-purple-900/20 p-7 sm:p-9 text-center">
+        <p class="text-white text-lg font-semibold mb-2" data-i18n="devsites.cta.text">Precisa de uma landing page com SEO configurado?</p>
+        <p class="text-gray-400 text-sm mb-6" data-i18n="cta.note">Você me chama no WhatsApp, conta o que precisa e vemos juntos o melhor caminho. Atendimento remoto.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 transition-colors px-6 py-3 rounded-xl font-medium">
+            <i class="fab fa-whatsapp text-lg" aria-hidden="true"></i> <span data-i18n="cta.primary">Conversar sobre seu projeto</span>
+          </a>
+          <a href="/#servicos" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all px-6 py-3 rounded-xl font-medium text-sm" data-i18n="hero.cta.secondary">Ver serviços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── FOOTER ─────────────────────────────────────────────── -->
   <footer class="border-t border-white/5 py-8">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span class="text-gray-600 text-sm" data-i18n="footer.rights.short">
-        © 2026 Guilherme Scandelari. Todos os direitos reservados.
+      <span class="text-gray-400 text-sm" data-i18n="footer.rights.short">
+        © 2026 GScandelari Dev &amp; Systems Ltda. Todos os direitos reservados.
       </span>
-      <div class="flex items-center gap-5 text-gray-600">
+      <div class="flex items-center gap-5 text-gray-400">
         <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
-           class="hover:text-white transition-colors text-lg"><i class="fab fa-github"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fab fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a>
         <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
-           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin"></i></a>
+           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a>
         <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
-           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp"></i></a>
+           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp" aria-hidden="true"></i><span class="sr-only">WhatsApp</span></a>
         <a href="mailto:scandelari.guilherme@hotmail.com"
-           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a>
       </div>
     </div>
   </footer>
