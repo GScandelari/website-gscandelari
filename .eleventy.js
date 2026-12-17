@@ -21,6 +21,7 @@ async function getCmsPostCollectionItems() {
         url: `/blog/${post.slug}/`,
         date: new Date(post.date),
         data: {
+          updated: post.updated,
           title: post.title,
           description: post.description,
           tags: post.tags,
@@ -112,6 +113,17 @@ module.exports = function (eleventyConfig) {
     if (p.startsWith("http")) return p;
     return root + (p.startsWith("/") ? p : "/" + p);
   });
+
+  // Firebase Hosting serve tudo com trailingSlash:false — "/blog/x/" responde
+  // 301 para "/blog/x". Toda URL que o site publica (links, canonical,
+  // sitemap, og:url) passa por aqui para já sair na forma final.
+  eleventyConfig.addFilter("cleanUrl", (url) => {
+    const u = String(url || "");
+    if (u === "/" || u.endsWith("://") ) return u;
+    return u.replace(/\/(?=($|[?#]))/, "");
+  });
+
+  eleventyConfig.addFilter("encodeUri", (url) => encodeURI(decodeURI(String(url || ""))));
 
   eleventyConfig.addFilter("urlencode", (value) => {
     return encodeURIComponent(String(value || ""));

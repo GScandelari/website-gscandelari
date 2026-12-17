@@ -32,6 +32,7 @@ module.exports = async function () {
             lang: post.lang || "pt",
             locale: "pt",
             date: post.createdAt,
+            updated: post.updatedAt || post.createdAt,
             content: post.content,
           },
         ];
@@ -47,6 +48,7 @@ module.exports = async function () {
             lang: "en",
             locale: "en",
             date: post.createdAt,
+            updated: post.updatedAt || post.createdAt,
             content: en.content,
           });
         }

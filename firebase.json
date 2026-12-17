@@ -41,6 +41,11 @@
         "source": "/favicon.ico",
         "destination": "/favicon/favicon.ico",
         "type": 301
+      },
+      {
+        "regex": "^/imgs/curva(%20| )mestra(%20| )system\\.png$",
+        "destination": "/imgs/curva-mestra-system.webp",
+        "type": 301
       }
     ]
   }
