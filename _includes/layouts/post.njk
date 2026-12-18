@@ -15,8 +15,8 @@ pageType: post
 <article class="pt-28 pb-24">
   <div class="max-w-[765px] mx-auto px-6 post-enter">
 
-    <a href="/blog/"
-       class="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-blue-400 transition-colors mb-10">
+    <a href="/blog"
+       class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors mb-10">
       <i class="fas fa-arrow-left text-[10px]"></i>
       <span data-i18n="blog.back">Voltar ao blog</span>
     </a>
@@ -26,7 +26,7 @@ pageType: post
       <div class="flex items-center gap-2 mb-5 flex-wrap">
         {% for tag in tags %}
           {% if tag != 'posts' %}
-          <a href="/blog/tags/{{ tag }}/"
+          <a href="/blog/tags/{{ tag | urlencode }}"
              class="text-xs px-2.5 py-1 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20 hover:border-blue-500/40 transition-colors">{{ tag }}</a>
           {% endif %}
         {% endfor %}
@@ -43,7 +43,7 @@ pageType: post
       </p>
       {% endif %}
 
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-500 pt-5 border-t border-white/5">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-400 pt-5 border-t border-white/5">
         <span class="inline-flex items-center gap-2">
           <i class="far fa-calendar text-blue-400/80 text-xs"></i>
           <time datetime="{{ postDate | isoDate }}" data-i18n-date>{{ postDate | dateDisplay }}</time>
@@ -67,16 +67,16 @@ pageType: post
     </div>
 
     <div class="mt-14 pt-8 border-t border-white/5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-      <p class="text-sm text-gray-500" data-i18n="blog.share">Compartilhar</p>
+      <p class="text-sm text-gray-400" data-i18n="blog.share">Compartilhar</p>
       <div class="flex flex-wrap gap-2">
-        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absoluteUrl(site.url) | urlencode }}"
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | cleanUrl | absoluteUrl(site.url) | urlencode }}"
            target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 text-sm bg-blue-600/10 hover:bg-blue-600/20 border border-blue-500/20 hover:border-blue-500/40 transition-all px-3.5 py-2 rounded-lg text-blue-400"
            aria-label="LinkedIn">
           <i class="fab fa-linkedin"></i>
           <span class="hidden sm:inline">LinkedIn</span>
         </a>
-        <a href="https://twitter.com/intent/tweet?url={{ page.url | absoluteUrl(site.url) | urlencode }}&text={{ title | urlencode }}"
+        <a href="https://twitter.com/intent/tweet?url={{ page.url | cleanUrl | absoluteUrl(site.url) | urlencode }}&text={{ title | urlencode }}"
            target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 text-sm bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all px-3.5 py-2 rounded-lg"
            aria-label="X">
@@ -94,8 +94,8 @@ pageType: post
     {% if olderPost or newerPost %}
     <nav class="mt-10 grid sm:grid-cols-2 gap-3" aria-label="Navegação entre artigos">
       {% if olderPost %}
-      <a href="{{ olderPost.url }}" class="bg-white/[0.03] border border-white/8 hover:border-blue-500/25 transition-all rounded-xl p-5 group card-hover">
-        <div class="text-xs text-gray-500 mb-2 inline-flex items-center gap-2">
+      <a href="{{ olderPost.url | cleanUrl }}" class="bg-white/[0.03] border border-white/8 hover:border-blue-500/25 transition-all rounded-xl p-5 group card-hover">
+        <div class="text-xs text-gray-400 mb-2 inline-flex items-center gap-2">
           <i class="fas fa-arrow-left text-[10px]"></i>
           <span data-i18n="blog.nav.previous">Artigo anterior</span>
         </div>
@@ -105,8 +105,8 @@ pageType: post
       <div class="hidden sm:block"></div>
       {% endif %}
       {% if newerPost %}
-      <a href="{{ newerPost.url }}" class="bg-white/[0.03] border border-white/8 hover:border-blue-500/25 transition-all rounded-xl p-5 group card-hover text-right">
-        <div class="text-xs text-gray-500 mb-2 inline-flex items-center gap-2 justify-end">
+      <a href="{{ newerPost.url | cleanUrl }}" class="bg-white/[0.03] border border-white/8 hover:border-blue-500/25 transition-all rounded-xl p-5 group card-hover text-right">
+        <div class="text-xs text-gray-400 mb-2 inline-flex items-center gap-2 justify-end">
           <span data-i18n="blog.nav.next">Próximo artigo</span>
           <i class="fas fa-arrow-right text-[10px]"></i>
         </div>
@@ -116,17 +116,31 @@ pageType: post
     </nav>
     {% endif %}
 
+    {% set relatedId = relatedServices.bySlug[slug] %}
+    {% if not relatedId %}{% for tag in tags %}{% if not relatedId and relatedServices.byTag[tag] %}{% set relatedId = relatedServices.byTag[tag] %}{% endif %}{% endfor %}{% endif %}
+    {% set related = relatedServices.services[relatedId] if relatedId else null %}
     <div class="mt-12 relative overflow-hidden rounded-2xl border border-blue-500/20 bg-gradient-to-br from-blue-900/25 via-gray-950 to-purple-900/20 p-7 sm:p-9">
       <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-blue-500/10 blur-3xl pointer-events-none"></div>
-      <p class="text-xs font-semibold tracking-widest text-blue-400 uppercase mb-3" data-i18n="blog.cta.eyebrow">Continuar a conversa</p>
-      <p class="text-gray-300 leading-relaxed mb-6 max-w-lg" data-i18n="blog.cta.desc">
-        Tem um projeto em mente ou quer conversar sobre tecnologia? Estou disponível para consultoria, freelance e oportunidades.
+      {% if related %}
+      <p class="text-xs font-semibold tracking-widest text-blue-400 uppercase mb-3" data-i18n="related.eyebrow">Serviço relacionado</p>
+      <p class="text-white text-xl font-semibold mb-2">
+        <a href="/#{{ relatedId }}" class="hover:text-blue-400 transition-colors" data-i18n="{{ related.key }}">{{ related.name }}</a>
       </p>
-      <a href="/#contato"
-         class="inline-flex items-center gap-2 text-sm bg-blue-600 hover:bg-blue-500 transition-colors px-5 py-2.5 rounded-lg font-medium"
-         data-i18n="nav.cta">
-        Fale comigo
-      </a>
+      {% else %}
+      <p class="text-xs font-semibold tracking-widest text-blue-400 uppercase mb-3" data-i18n="blog.cta.eyebrow">Continuar a conversa</p>
+      {% endif %}
+      <p class="text-gray-300 leading-relaxed mb-6 max-w-lg" data-i18n="blog.cta.desc">
+        Tem um projeto em mente? Atendo pela GScandelari Dev &amp; Systems projetos de landing pages e SEO, sistemas sob encomenda, suporte e consultoria técnica.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm bg-blue-600 hover:bg-blue-500 transition-colors px-5 py-2.5 rounded-lg font-medium">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> <span data-i18n="cta.primary">Conversar sobre seu projeto</span>
+        </a>
+        <a href="/#servicos"
+           class="inline-flex items-center gap-2 text-sm bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all px-5 py-2.5 rounded-lg"
+           data-i18n="hero.cta.secondary">Ver serviços</a>
+      </div>
     </div>
 
   </div>

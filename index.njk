@@ -3,9 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n="page.index.title">Guilherme Scandelari | Desenvolvedor</title>
-  <meta name="description" content="Guilherme Scandelari, desenvolvedor freelance: sites profissionais, Firebase, Node.js e automação com IA para clínicas, especialistas e negócios em todo o Brasil." data-i18n-content="meta.index.description" />
-  <meta name="keywords" content="desenvolvedor freelance, criação de sites, Firebase, Node.js, automação com IA, APIs REST, landing pages, desenvolvedor Curitiba" data-i18n-content="meta.index.keywords" />
+  <title data-i18n="page.index.title">Sites, sistemas e consultoria técnica | GScandelari Dev &amp; Systems</title>
+  <meta name="description" content="Guilherme Scandelari, fundador da GScandelari Dev &amp; Systems: sites, sistemas, suporte e consultoria técnica, com mais de 14 anos atendendo empresas nacionais e internacionais." data-i18n-content="meta.index.description" />
+  <link rel="canonical" href="https://gscandelari.com.br/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gscandelari.com.br/" />
+  <meta property="og:site_name" content="Guilherme Scandelari" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Sites, sistemas e consultoria técnica | GScandelari Dev &amp; Systems" />
+  <meta property="og:description" content="Guilherme Scandelari, fundador da GScandelari Dev &amp; Systems: sites, sistemas, suporte e consultoria técnica, com mais de 14 anos atendendo empresas nacionais e internacionais." />
+  <meta property="og:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="GScandelari Dev &amp; Systems: sites, sistemas, suporte e consultoria técnica" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sites, sistemas e consultoria técnica | GScandelari Dev &amp; Systems" />
+  <meta name="twitter:description" content="Guilherme Scandelari, fundador da GScandelari Dev &amp; Systems: sites, sistemas, suporte e consultoria técnica." />
+  <meta name="twitter:image" content="https://gscandelari.com.br/imgs/og-gscandelari.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://gscandelari.com.br/#guilherme",
+        "name": "Guilherme Stanke Scandelari",
+        "alternateName": "Guilherme Scandelari",
+        "url": "https://gscandelari.com.br/",
+        "image": "https://gscandelari.com.br/imgs/profile.webp",
+        "jobTitle": "Fundador",
+        "worksFor": { "@id": "https://gscandelari.com.br/#empresa" },
+        "sameAs": [
+          "https://www.linkedin.com/in/guilherme-stanke-scandelari/",
+          "https://github.com/GScandelari"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://gscandelari.com.br/#empresa",
+        "name": "GScandelari Dev & Systems Ltda",
+        "alternateName": "GScandelari Dev & Systems",
+        "url": "https://gscandelari.com.br/",
+        "logo": "https://gscandelari.com.br/imgs/logo.webp",
+        "image": "https://gscandelari.com.br/imgs/og-gscandelari.png",
+        "description": "Desenvolvimento de landing pages e sistemas sob encomenda, configuração de SEO, suporte técnico e consultoria técnica, com atendimento remoto.",
+        "foundingDate": "2026-12-15",
+        "founder": { "@id": "https://gscandelari.com.br/#guilherme" },
+        "email": "scandelari.guilherme@hotmail.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "scandelari.guilherme@hotmail.com",
+          "availableLanguage": ["Portuguese", "English"]
+        },
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing pages e SEO" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas sob encomenda" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Suporte técnico" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consultoria técnica" } }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gscandelari.com.br/#site",
+        "url": "https://gscandelari.com.br/",
+        "name": "GScandelari",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://gscandelari.com.br/#empresa" }
+      }
+    ]
+  }
+  </script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1G1Q9SPLJQ"></script>
@@ -17,18 +88,20 @@
   </script>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon/android-chrome-512x512.png">
-  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon/android-chrome-512x512.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
 
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link rel="stylesheet" href="/css/tailwind.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     html { scroll-behavior: smooth; }
@@ -76,7 +149,7 @@
       width: 80%;
       max-width: 800px;
       height: 80%;
-      background-image: url('imgs/logo.png');
+      background-image: url('/imgs/logo.webp');
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;
@@ -97,14 +170,14 @@
   <!-- ── NAVBAR ─────────────────────────────────────────────── -->
   <nav class="fixed top-0 inset-x-0 z-50 bg-gray-950/80 backdrop-blur border-b border-white/5">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <span class="font-semibold tracking-tight text-white">GScandelari</span>
+      <a href="/" class="font-semibold tracking-tight text-white">GScandelari</a>
       <div class="hidden sm:flex items-center gap-6 text-sm text-gray-400">
         <a href="#sobre"    class="nav-link hover:text-white transition-colors" data-i18n="nav.about">Sobre</a>
         <a href="#servicos" class="nav-link hover:text-white transition-colors" data-i18n="nav.services">Serviços</a>
-        <a href="carreira.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
-        <a href="formacao.html" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
+        <a href="/carreira" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
+        <a href="/formacao" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
         <a href="#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
-        <a href="/blog/" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
+        <a href="/blog" class="nav-link hover:text-white transition-colors" data-i18n="nav.blog">Blog</a>
         <a href="#contato"  class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
       </div>
       <div class="flex items-center gap-3">
@@ -124,48 +197,40 @@
       <div class="flex flex-col lg:flex-row items-center gap-16">
 
         <!-- Text -->
-        <div class="flex-1 animate-slide-up">
+        <div class="flex-1">
           <span class="inline-block text-xs font-semibold tracking-widest text-blue-400 uppercase mb-4" data-i18n="hero.eyebrow">
-            Engenheiro de Suporte de Software
+            GScandelari Dev &amp; Systems
           </span>
-          <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6">
-            Guilherme<br/>
-            <span class="gradient-text">Scandelari</span>
+          <h1 class="text-4xl lg:text-5xl font-bold leading-tight mb-6">
+            <span data-i18n="hero.title.before">Sites, sistemas, </span><span class="gradient-text" data-i18n="hero.title.gradient">suporte e consultoria técnica</span>
           </h1>
-          <p class="text-gray-400 text-lg leading-relaxed mb-8 max-w-xl" data-i18n="hero.bio">
-            Profissional com mais de 14 anos de experiência em TI, especializado em análise de sistemas,
-            suporte técnico e gestão de projetos. Atuando em ambientes corporativos globais com foco em
-            troubleshooting, resolução de incidentes e otimização de processos.
+          <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-xl" data-i18n="hero.bio">
+            Me chamo Guilherme Stanke Scandelari, fundador da GScandelari Dev &amp; Systems. São mais de 14 anos
+            de experiência em TI atendendo empresas nacionais e internacionais.
           </p>
 
-          <!-- Social buttons -->
-          <div class="flex flex-wrap gap-4 mb-10">
-            <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
-               class="flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all px-5 py-3 rounded-xl font-medium text-sm">
-              <i class="fab fa-github text-lg"></i> GitHub
+          <!-- CTA -->
+          <div class="flex flex-wrap items-center gap-4 mb-4">
+            <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 transition-colors px-6 py-3 rounded-xl font-medium">
+              <i class="fab fa-whatsapp text-lg" aria-hidden="true"></i> <span data-i18n="cta.primary">Conversar sobre seu projeto</span>
             </a>
-            <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
-               class="flex items-center gap-2 bg-blue-600/10 hover:bg-blue-600/20 border border-blue-500/20 hover:border-blue-500/40 transition-all px-5 py-3 rounded-xl font-medium text-sm text-blue-400">
-              <i class="fab fa-linkedin text-lg"></i> LinkedIn
+            <a href="#servicos"
+               class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all px-6 py-3 rounded-xl font-medium text-sm"
+               data-i18n="hero.cta.secondary">
+              Ver serviços
             </a>
           </div>
-
-          <!-- Tech badges -->
-          <div class="flex flex-wrap gap-2">
-            <span class="tech-badge px-3 py-1 bg-blue-500/10 border border-blue-500/20 rounded-full text-xs text-blue-400 font-medium">Python</span>
-            <span class="tech-badge px-3 py-1 bg-yellow-500/10 border border-yellow-500/20 rounded-full text-xs text-yellow-400 font-medium">SQL</span>
-            <span class="tech-badge px-3 py-1 bg-purple-500/10 border border-purple-500/20 rounded-full text-xs text-purple-400 font-medium">Jira</span>
-            <span class="tech-badge px-3 py-1 bg-cyan-500/10 border border-cyan-500/20 rounded-full text-xs text-cyan-400 font-medium">Kibana</span>
-            <span class="tech-badge px-3 py-1 bg-green-500/10 border border-green-500/20 rounded-full text-xs text-green-400 font-medium">Zendesk</span>
-            <span class="tech-badge px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-full text-xs text-orange-400 font-medium">JavaScript</span>
-          </div>
+          <p class="text-gray-400 text-sm max-w-xl" data-i18n="cta.note">
+            Você me chama no WhatsApp, conta o que precisa e vemos juntos o melhor caminho. Atendimento remoto.
+          </p>
         </div>
 
         <!-- Avatar -->
         <div class="flex-shrink-0 animate-fade-in section-delay-2">
           <div class="relative">
             <div class="w-[300px] h-[300px] rounded-3xl overflow-hidden border border-white/10">
-              <img src="imgs/profile.png" alt="Guilherme Scandelari" class="w-full h-full object-cover">
+              <img src="/imgs/profile.webp" alt="Foto de Guilherme Stanke Scandelari" width="350" height="350" fetchpriority="high" class="w-full h-full object-cover">
             </div>
             <!-- Decorative ring -->
             <div class="absolute -inset-3 rounded-3xl border border-blue-500/10 pointer-events-none"></div>
@@ -177,27 +242,27 @@
     </div>
   </section>
 
-  <!-- ── SOBRE ─────────────────────────────────────────────── -->
+  <!-- ── QUEM ESTÁ POR TRÁS ────────────────────────────────── -->
   <section id="sobre" class="py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-3"><span data-i18n="about.heading.before">Sobre </span><span class="gradient-text" data-i18n="about.heading.gradient">mim</span></h2>
-      <p class="text-gray-500 mb-12 text-sm uppercase tracking-widest" data-i18n="about.subtitle">Quem sou eu</p>
+      <h2 class="text-3xl font-bold mb-3"><span data-i18n="about.heading.before">Quem está </span><span class="gradient-text" data-i18n="about.heading.gradient">por trás</span></h2>
+      <p class="text-gray-400 mb-12 text-sm uppercase tracking-widest" data-i18n="about.subtitle">A empresa e o fundador</p>
 
       <div class="grid lg:grid-cols-2 gap-12 items-start">
         <div class="space-y-4 text-gray-400 leading-relaxed">
           <p data-i18n-html="about.p1">
-            Como <strong class="text-white">Engenheiro de Suporte de Software</strong>, tenho mais de uma década de experiência
-            garantindo estabilidade, confiabilidade e continuidade operacional de plataformas internas e sistemas dedicados.
-            Minha atuação é focada em suporte técnico N2 (L2), onde sou especializado em analisar e resolver incidentes
-            complexos em produção com uma abordagem orientada à causa raiz, utilizando habilidades em resolução de
-            problemas de software e Python.
+            A <strong class="text-white">GScandelari Dev &amp; Systems Ltda</strong> é a empresa pela qual atendo
+            projetos de landing pages e SEO, sistemas sob encomenda, suporte técnico e consultoria técnica, com
+            emissão de nota fiscal e atendimento remoto.
           </p>
           <p data-i18n-html="about.p2">
-            Com uma sólida experiência em troubleshooting de sistemas distribuídos e aplicações corporativas, meu trabalho
-            facilita operações contínuas e aprimora processos técnicos. Sou comprometido em entregar soluções eficazes que
-            impulsionam a produtividade e melhoram a experiência de usuários e parceiros, alinhando-se à missão da empresa
-            de fomentar a inovação e a excelência operacional.
+            Antes de abrir a empresa, passei mais de 14 anos em TI, em empresas nacionais e internacionais, a maior
+            parte em suporte técnico N2: analisando e resolvendo incidentes em produção pela causa raiz. É essa
+            experiência de manter software funcionando que levo para cada projeto.
           </p>
+          <a href="/carreira" class="inline-flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300 transition-colors">
+            <span data-i18n="about.career.link">Ver trajetória completa</span> <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+          </a>
         </div>
 
         <!-- Stats cards -->
@@ -210,14 +275,6 @@
             <div class="text-4xl font-bold gradient-text mb-1">8</div>
             <div class="text-gray-400 text-sm" data-i18n="about.stat.companies">Empresas globais</div>
           </div>
-          <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-            <div class="text-4xl font-bold gradient-text mb-1">4</div>
-            <div class="text-gray-400 text-sm" data-i18n="about.stat.degrees">Pós-graduações</div>
-          </div>
-          <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-            <div class="text-4xl font-bold gradient-text mb-1">50+</div>
-            <div class="text-gray-400 text-sm" data-i18n="about.stat.skills">Habilidades técnicas</div>
-          </div>
         </div>
       </div>
     </div>
@@ -226,77 +283,79 @@
   <!-- ── SERVIÇOS ───────────────────────────────────────────── -->
   <section id="servicos" class="py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-3"><span data-i18n="services.heading.before">Meus </span><span class="gradient-text" data-i18n="services.heading.gradient">serviços</span></h2>
-      <p class="text-gray-500 mb-12 text-sm uppercase tracking-widest" data-i18n="services.subtitle">O que eu faço</p>
+      <h2 class="text-3xl font-bold mb-3"><span data-i18n="services.heading.before">Serviços </span><span class="gradient-text" data-i18n="services.heading.gradient">da empresa</span></h2>
+      <p class="text-gray-400 mb-12 text-sm uppercase tracking-widest" data-i18n="services.subtitle">O que a GScandelari Dev &amp; Systems entrega</p>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid sm:grid-cols-2 gap-6">
 
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fas fa-globe text-blue-400 text-xl"></i>
-          </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service1.title">Dev Sites: Sites para HOF</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service1.desc">
-            Desenvolvimento de sites profissionais para especialistas de alta performance,
-            com uso de IA para agilizar entregas sem abrir mão da qualidade.
-          </p>
-        </div>
-
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fas fa-fire text-orange-400 text-xl"></i>
-          </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service2.title">Firebase & Backend</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service2.desc">
-            Configuração e integração de soluções serverless, Firestore,
-            autenticação e Cloud Functions.
-          </p>
-        </div>
-
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fas fa-server text-green-400 text-xl"></i>
-          </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service3.title">APIs & Node.js</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service3.desc">
-            Desenvolvimento de APIs REST robustas, integrações e microsserviços com
-            Node.js e Express.
-          </p>
-        </div>
-
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fab fa-python text-blue-300 text-xl"></i>
-          </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service4.title">Automação & Python</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service4.desc">
-            Scripts de automação, webscraping, processamento de dados e integrações
-            com ferramentas de produtividade.
-          </p>
-        </div>
-
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
+        <div id="landing-pages" class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover scroll-mt-24">
           <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fas fa-mobile-alt text-purple-400 text-xl"></i>
+            <i class="fas fa-globe text-purple-400 text-xl" aria-hidden="true"></i>
           </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service5.title">Landing Pages</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service5.desc">
-            Páginas de alta conversão, responsivas e otimizadas para SEO, com design
-            moderno e carregamento rápido.
+          <h3 class="font-semibold text-white text-lg mb-2" data-i18n="service.lp.title">Landing pages e SEO</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4" data-i18n="service.lp.desc">
+            Para quem precisa ser encontrado e bem apresentado na internet. Desenvolvo landing pages personalizadas,
+            responsivas e rápidas, e faço a configuração de SEO: títulos e descrições, sitemap, dados estruturados e
+            o que mais o site precisar para aparecer nas buscas.
+          </p>
+          <a href="/dev-sites" class="text-sm text-blue-400 hover:text-blue-300 transition-colors inline-flex items-center gap-1">
+            <span data-i18n="service.lp.link">Ver páginas que desenvolvi</span> <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="sistemas" class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover scroll-mt-24">
+          <div class="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-server text-orange-400 text-xl" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-semibold text-white text-lg mb-2" data-i18n="service.systems.title">Sistemas sob encomenda</h3>
+          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service.systems.desc">
+            Para quando a ferramenta pronta não atende ao seu processo. Desenvolvo sistemas web e APIs sob medida,
+            com Firebase, Node.js e bancos de dados relacionais ou NoSQL, do modelo de dados à publicação.
           </p>
         </div>
 
-        <div class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 bg-cyan-500/10 rounded-xl flex items-center justify-center mb-4">
-            <i class="fas fa-database text-cyan-400 text-xl"></i>
+        <div id="suporte" class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover scroll-mt-24">
+          <div class="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-headset text-green-400 text-xl" aria-hidden="true"></i>
           </div>
-          <h3 class="font-semibold text-white mb-2" data-i18n="service6.title">Banco de Dados</h3>
-          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service6.desc">
-            Modelagem e administração de bancos relacionais e NoSQL. Firestore,
-            PostgreSQL e MySQL.
+          <h3 class="font-semibold text-white text-lg mb-2" data-i18n="service.support.title">Suporte técnico</h3>
+          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service.support.desc">
+            Para sistemas que precisam continuar funcionando, tanto os que eu desenvolvo quanto os que a sua empresa
+            já usa. Análise e resolução de incidentes pela causa raiz, com contrato por demanda ou mensal.
           </p>
         </div>
 
+        <div id="consultoria" class="bg-white/3 border border-white/8 rounded-2xl p-6 card-hover scroll-mt-24">
+          <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-compass text-blue-400 text-xl" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-semibold text-white text-lg mb-2" data-i18n="service.consulting.title">Consultoria técnica</h3>
+          <p class="text-gray-400 text-sm leading-relaxed" data-i18n="service.consulting.desc">
+            Para equipes que querem organizar a operação: estruturação do processo de suporte, uso de IA no dia a
+            dia da equipe e boas práticas de gestão de projetos.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="mt-6 bg-white/3 border border-white/8 rounded-2xl p-5 flex items-start gap-4">
+        <div class="w-10 h-10 bg-cyan-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+          <i class="fab fa-python text-cyan-400 text-lg" aria-hidden="true"></i>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed" data-i18n-html="service.extra.desc">
+          <strong class="text-white">Também faço:</strong> automação com Python, com scripts, webscraping,
+          processamento de dados e integrações com ferramentas de produtividade.
+        </p>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 transition-colors px-6 py-3 rounded-xl font-medium">
+          <i class="fab fa-whatsapp text-lg" aria-hidden="true"></i> <span data-i18n="cta.primary">Conversar sobre seu projeto</span>
+        </a>
+        <p class="text-gray-400 text-sm mt-3" data-i18n="cta.note">
+          Você me chama no WhatsApp, conta o que precisa e vemos juntos o melhor caminho. Atendimento remoto.
+        </p>
       </div>
     </div>
   </section>
@@ -304,16 +363,16 @@
   <!-- ── PROJETOS ───────────────────────────────────────────── -->
   <section id="projetos" class="py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-3"><span data-i18n="projects.heading.before">Projetos </span><span class="gradient-text" data-i18n="projects.heading.gradient">recentes</span></h2>
-      <p class="text-gray-500 mb-12 text-sm uppercase tracking-widest" data-i18n="projects.subtitle">Meu portfólio</p>
+      <h2 class="text-3xl font-bold mb-3"><span data-i18n="projects.heading.before">Projetos </span><span class="gradient-text" data-i18n="projects.heading.gradient">entregues</span></h2>
+      <p class="text-gray-400 mb-12 text-sm uppercase tracking-widest" data-i18n="projects.subtitle">Trabalhos em produção</p>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid sm:grid-cols-2 gap-6">
 
         <!-- Curva Mestra — destaque -->
-        <div class="group sm:col-span-2 lg:col-span-1 bg-gradient-to-br from-purple-900/20 to-blue-900/20 border border-purple-500/20 rounded-2xl overflow-hidden card-hover">
+        <div class="group bg-gradient-to-br from-purple-900/20 to-blue-900/20 border border-purple-500/20 rounded-2xl overflow-hidden card-hover">
           <div class="h-40 flex items-center justify-center relative overflow-hidden">
-            <img src="imgs/curva mestra system.png" alt="Curva Mestra" class="h-full w-full object-contain p-4" />
-            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-yellow-500/10 text-yellow-400 rounded-full border border-yellow-500/20 font-medium">MVP</span>
+            <img src="/imgs/curva-mestra-system.webp" alt="Logo do sistema Curva Mestra" width="400" height="400" loading="lazy" decoding="async" class="h-full w-full object-contain p-4" />
+            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20 font-medium" data-i18n="project.badge.production">Em produção</span>
           </div>
           <div class="p-5">
             <div class="flex items-center gap-2 mb-2 flex-wrap">
@@ -323,70 +382,47 @@
             </div>
             <h3 class="font-semibold text-white mb-2">Curva Mestra</h3>
             <p class="text-gray-400 text-sm leading-relaxed mb-4" data-i18n="project.curvamestra.desc">
-              SaaS para gestão de inventário de clínicas de harmonização facial e corporal,
-              desenvolvido com uso de IA. Sistema em fase de MVP.
+              Sistema de gestão de estoque para clínicas de harmonização facial e corporal, desenvolvido com uso
+              de IA. Em produção.
             </p>
             <div class="flex items-center gap-3">
               <a href="https://curvamestra.com.br" target="_blank" rel="noopener noreferrer"
                  class="text-xs text-purple-400 hover:text-purple-300 transition-colors flex items-center gap-1">
-                <i class="fas fa-arrow-up-right-from-square"></i> curvamestra.com.br
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> curvamestra.com.br
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Dev Sites -->
+        <!-- Landing pages HOF (portfólio /dev-sites) -->
         <div class="group bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
           <div class="h-40 flex items-center justify-center">
-            <img src="imgs/logo.png" alt="Dev Sites" class="h-full w-full object-contain p-4" />
+            <img src="/imgs/logo.webp" alt="Logo GScandelari" width="800" height="800" loading="lazy" decoding="async" class="h-full w-full object-contain p-4" />
           </div>
           <div class="p-5">
             <div class="flex items-center gap-2 mb-2 flex-wrap">
               <span class="text-xs px-2 py-0.5 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20">JavaScript</span>
               <span class="text-xs px-2 py-0.5 bg-cyan-500/10 text-cyan-400 rounded-full border border-cyan-500/20">IA</span>
             </div>
-            <h3 class="font-semibold text-white mb-2">Dev Sites</h3>
+            <h3 class="font-semibold text-white mb-2" data-i18n="project.devsites.title">Landing pages para o mercado de harmonização</h3>
             <p class="text-gray-400 text-sm leading-relaxed mb-4" data-i18n="project.devsites.desc">
-              Desenvolvimento de sites para especialistas HOF, com uso de IA para
-              agilizar entregas e elevar a qualidade do produto final.
+              Portfólio das landing pages que desenvolvi para profissionais do mercado de harmonização (HOF), com
+              uso de IA para agilizar entregas sem abrir mão da qualidade.
             </p>
             <div class="flex items-center gap-4">
-              <a href="https://github.com/GScandelari/website-gscandelari" target="_blank" rel="noopener noreferrer"
-                 class="text-xs text-blue-400 hover:text-blue-300 transition-colors flex items-center gap-1">
-                <i class="fab fa-github"></i> <span data-i18n="project.devsites.github">Ver no GitHub</span>
-              </a>
-              <a href="dev-sites.html"
+              <a href="/dev-sites"
                  class="text-xs text-cyan-400 hover:text-cyan-300 transition-colors flex items-center gap-1">
-                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="project.devsites.viewsites">Ver sites criados</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i> <span data-i18n="project.devsites.viewsites">Ver páginas desenvolvidas</span>
               </a>
             </div>
-          </div>
-        </div>
-
-        <!-- Robótica Educacional -->
-        <div class="group bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
-          <div class="h-40 flex items-center justify-center">
-            <img src="imgs/logo_s4a.png" alt="Robótica Educacional" class="h-full w-full object-contain p-4" />
-          </div>
-          <div class="p-5">
-            <div class="flex items-center gap-2 mb-2 flex-wrap">
-              <span class="text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20">Arduino</span>
-              <span class="text-xs px-2 py-0.5 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20">S4A</span>
-            </div>
-            <h3 class="font-semibold text-white mb-2">Robótica Educacional</h3>
-            <p class="text-gray-400 text-sm leading-relaxed mb-4" data-i18n="project.robotica.desc">
-              Projeto educacional usando Arduino e S4A para criar maquetes robotizadas.
-              Implementado na rede pública de ensino de Itanhaém-SP.
-            </p>
-            <span class="text-xs text-gray-500">2012 - Grupo Educacional Expoente</span>
           </div>
         </div>
 
         <!-- gscandelari-ecommerce-api -->
         <div class="group bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
           <div class="h-40 flex items-center justify-center relative overflow-hidden">
-            <img src="imgs/ecommerce-api.svg" alt="gscandelari-ecommerce-api" class="h-full w-full object-contain p-4" />
-            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20 font-medium">Produção</span>
+            <img src="/imgs/ecommerce-api.svg" alt="Ícone da gscandelari-ecommerce-api" width="160" height="160" loading="lazy" decoding="async" class="h-full w-full object-contain p-4" />
+            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20 font-medium" data-i18n="project.badge.production">Em produção</span>
           </div>
           <div class="p-5">
             <div class="flex items-center gap-2 mb-2 flex-wrap">
@@ -405,11 +441,11 @@
             <div class="flex items-center gap-4">
               <a href="https://github.com/GScandelari/gscandelari-ecommerce-api" target="_blank" rel="noopener noreferrer"
                  class="text-xs text-blue-400 hover:text-blue-300 transition-colors flex items-center gap-1">
-                <i class="fab fa-github"></i> <span data-i18n="project.ecommerceapi.github">Ver no GitHub</span>
+                <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="project.ecommerceapi.github">Ver no GitHub</span>
               </a>
               <a href="https://gscandelari-ecommerce-api.web.app" target="_blank" rel="noopener noreferrer"
                  class="text-xs text-cyan-400 hover:text-cyan-300 transition-colors flex items-center gap-1">
-                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="project.ecommerceapi.demo">Ver projeto no ar</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-i18n="project.ecommerceapi.demo">Ver projeto no ar</span>
               </a>
             </div>
           </div>
@@ -418,8 +454,8 @@
         <!-- CMS do Blog -->
         <div class="group bg-white/3 border border-white/8 rounded-2xl overflow-hidden card-hover">
           <div class="h-40 flex items-center justify-center relative overflow-hidden">
-            <img src="imgs/cms-logo.png" alt="CMS do Blog" class="h-full w-full object-contain p-4" />
-            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20 font-medium">Produção</span>
+            <img src="/imgs/cms-logo.webp" alt="Logo do CMS do blog" width="400" height="400" loading="lazy" decoding="async" class="h-full w-full object-contain p-4" />
+            <span class="absolute top-3 right-3 text-xs px-2 py-0.5 bg-green-500/10 text-green-400 rounded-full border border-green-500/20 font-medium" data-i18n="project.badge.production">Em produção</span>
           </div>
           <div class="p-5">
             <div class="flex items-center gap-2 mb-2 flex-wrap">
@@ -437,11 +473,11 @@
             <div class="flex items-center gap-4">
               <a href="https://github.com/GScandelari/cms" target="_blank" rel="noopener noreferrer"
                  class="text-xs text-blue-400 hover:text-blue-300 transition-colors flex items-center gap-1">
-                <i class="fab fa-github"></i> <span data-i18n="project.cms.github">Ver no GitHub</span>
+                <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="project.cms.github">Ver no GitHub</span>
               </a>
-              <a href="cms.html"
+              <a href="/cms"
                  class="text-xs text-cyan-400 hover:text-cyan-300 transition-colors flex items-center gap-1">
-                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="project.cms.learnmore">Saiba mais</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-i18n="project.cms.learnmore">Saiba mais</span>
               </a>
             </div>
           </div>
@@ -452,7 +488,7 @@
       <div class="text-center mt-10">
         <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white border border-white/10 hover:border-white/20 transition-all px-6 py-3 rounded-xl">
-          <i class="fab fa-github"></i> <span data-i18n="projects.viewall">Ver todos os projetos no GitHub</span>
+          <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="projects.viewall">Ver todos os projetos no GitHub</span>
         </a>
       </div>
     </div>
@@ -462,7 +498,7 @@
   <section id="blog" class="py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6">
       <h2 class="text-3xl font-bold mb-3"><span data-i18n="blog.teaser.heading.before">Do </span><span class="gradient-text" data-i18n="blog.teaser.heading.gradient">blog</span></h2>
-      <p class="text-gray-500 mb-12 text-sm uppercase tracking-widest" data-i18n="blog.hero.eyebrow">Publicações</p>
+      <p class="text-gray-400 mb-12 text-sm uppercase tracking-widest" data-i18n="blog.hero.eyebrow">Publicações</p>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {% for post in collections.posts.slice(0, 3) %}
@@ -471,18 +507,18 @@
             <div class="flex items-center gap-2 mb-3 flex-wrap">
               {% for tag in post.data.tags %}
                 {% if tag != 'posts' %}
-                <a href="/blog/tags/{{ tag }}/" class="text-xs px-2 py-0.5 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20 hover:border-blue-500/40 transition-colors">{{ tag }}</a>
+                <a href="/blog/tags/{{ tag | urlencode }}" class="text-xs px-2 py-0.5 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20 hover:border-blue-500/40 transition-colors">{{ tag }}</a>
                 {% endif %}
               {% endfor %}
             </div>
-            <time class="text-xs text-gray-500 mb-2" datetime="{{ post.date | isoDate }}" data-i18n-date>{{ post.date | dateDisplay("pt-BR") }}</time>
+            <time class="text-xs text-gray-400 mb-2" datetime="{{ post.date | isoDate }}" data-i18n-date>{{ post.date | dateDisplay("pt-BR") }}</time>
             <h3 class="font-semibold text-white mb-2 text-lg leading-snug">
-              <a href="{{ post.url }}" data-pt-href="{{ post.url }}" data-pt-text="{{ post.data.title }}"{% if post.data.enUrl %} data-en-href="{{ post.data.enUrl }}"{% endif %}{% if post.data.enTitle %} data-en-text="{{ post.data.enTitle }}"{% endif %} class="hover:text-blue-400 transition-colors">{{ post.data.title }}</a>
+              <a href="{{ post.url | cleanUrl }}" data-pt-href="{{ post.url | cleanUrl }}" data-pt-text="{{ post.data.title }}"{% if post.data.enUrl %} data-en-href="{{ post.data.enUrl | cleanUrl }}"{% endif %}{% if post.data.enTitle %} data-en-text="{{ post.data.enTitle }}"{% endif %} class="hover:text-blue-400 transition-colors">{{ post.data.title }}</a>
             </h3>
             <p class="text-gray-400 text-sm leading-relaxed mb-4 flex-1" data-pt-text="{{ post.data.description | excerpt }}"{% if post.data.enDescription %} data-en-text="{{ post.data.enDescription | excerpt }}"{% endif %}>
               {{ post.data.description | excerpt }}
             </p>
-            <a href="{{ post.url }}" data-pt-href="{{ post.url }}"{% if post.data.enUrl %} data-en-href="{{ post.data.enUrl }}"{% endif %} class="text-xs text-blue-400 hover:text-blue-300 transition-colors inline-flex items-center gap-1 mt-auto">
+            <a href="{{ post.url | cleanUrl }}" data-pt-href="{{ post.url | cleanUrl }}"{% if post.data.enUrl %} data-en-href="{{ post.data.enUrl | cleanUrl }}"{% endif %} class="text-xs text-blue-400 hover:text-blue-300 transition-colors inline-flex items-center gap-1 mt-auto">
               <span data-i18n="blog.read.more">Ler artigo</span> <i class="fas fa-arrow-right text-[10px]"></i>
             </a>
           </div>
@@ -502,16 +538,18 @@
   <section id="contato" class="py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6">
       <h2 class="text-3xl font-bold mb-3"><span data-i18n="contact.heading.before">Entre em </span><span class="gradient-text" data-i18n="contact.heading.gradient">contato</span></h2>
-      <p class="text-gray-500 mb-12 text-sm uppercase tracking-widest" data-i18n="contact.subtitle">Vamos conversar</p>
+      <p class="text-gray-400 mb-12 text-sm uppercase tracking-widest" data-i18n="contact.subtitle">Vamos conversar sobre o seu projeto</p>
 
       <div class="grid lg:grid-cols-2 gap-12">
 
         <!-- Left: CTA text -->
         <div>
-          <p class="text-gray-400 leading-relaxed mb-8" data-i18n="contact.p">
-            Tem um projeto em mente ou quer conversar sobre oportunidades? Estou disponível
-            para consultoria técnica, projetos freelance e oportunidades full-time.
-            Vamos conversar sobre como posso ajudar seu negócio.
+          <p class="text-gray-400 leading-relaxed mb-4" data-i18n="contact.p">
+            Atendo pela GScandelari Dev &amp; Systems projetos de landing pages e SEO, sistemas sob encomenda,
+            suporte técnico e consultoria técnica, com emissão de nota fiscal.
+          </p>
+          <p class="text-gray-400 leading-relaxed mb-8" data-i18n="cta.note">
+            Você me chama no WhatsApp, conta o que precisa e vemos juntos o melhor caminho. Atendimento remoto.
           </p>
 
           <div class="space-y-4">
@@ -519,37 +557,25 @@
             <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
                class="flex items-center gap-4 bg-green-500/5 border border-green-500/15 hover:border-green-500/30 transition-all rounded-xl px-5 py-4 group">
               <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                <i class="fab fa-whatsapp text-green-400 text-xl"></i>
+                <i class="fab fa-whatsapp text-green-400 text-xl" aria-hidden="true"></i>
               </div>
               <div>
-                <div class="text-xs text-gray-500 mb-0.5">WhatsApp</div>
-                <div class="text-white font-medium text-sm">(41) 9 8515-4041</div>
+                <div class="text-xs text-gray-400 mb-0.5" data-i18n="cta.primary">Conversar sobre seu projeto</div>
+                <div class="text-white font-medium text-sm">WhatsApp: (41) 9 8515-4041</div>
               </div>
-              <i class="fas fa-arrow-right text-gray-600 group-hover:text-green-400 transition-colors ml-auto text-sm"></i>
+              <i class="fas fa-arrow-right text-gray-500 group-hover:text-green-400 transition-colors ml-auto text-sm" aria-hidden="true"></i>
             </a>
 
             <a href="mailto:scandelari.guilherme@hotmail.com"
                class="flex items-center gap-4 bg-blue-500/5 border border-blue-500/15 hover:border-blue-500/30 transition-all rounded-xl px-5 py-4 group">
               <div class="w-10 h-10 bg-blue-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                <i class="fas fa-envelope text-blue-400 text-xl"></i>
+                <i class="fas fa-envelope text-blue-400 text-xl" aria-hidden="true"></i>
               </div>
               <div>
-                <div class="text-xs text-gray-500 mb-0.5" data-i18n="contact.email.personal">E-mail pessoal</div>
+                <div class="text-xs text-gray-400 mb-0.5" data-i18n="contact.email">E-mail</div>
                 <div class="text-white font-medium text-sm">scandelari.guilherme@hotmail.com</div>
               </div>
-              <i class="fas fa-arrow-right text-gray-600 group-hover:text-blue-400 transition-colors ml-auto text-sm"></i>
-            </a>
-
-            <a href="mailto:scandelari.guilherme@curvamestra.com"
-               class="flex items-center gap-4 bg-purple-500/5 border border-purple-500/15 hover:border-purple-500/30 transition-all rounded-xl px-5 py-4 group">
-              <div class="w-10 h-10 bg-purple-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                <i class="fas fa-briefcase text-purple-400 text-xl"></i>
-              </div>
-              <div>
-                <div class="text-xs text-gray-500 mb-0.5" data-i18n="contact.email.professional">E-mail profissional</div>
-                <div class="text-white font-medium text-sm">scandelari.guilherme@curvamestra.com</div>
-              </div>
-              <i class="fas fa-arrow-right text-gray-600 group-hover:text-purple-400 transition-colors ml-auto text-sm"></i>
+              <i class="fas fa-arrow-right text-gray-500 group-hover:text-blue-400 transition-colors ml-auto text-sm" aria-hidden="true"></i>
             </a>
 
           </div>
@@ -558,34 +584,33 @@
         <!-- Right: Social links -->
         <div class="flex flex-col gap-4">
 
-          <a href="https://github.com/GScandelari/website-gscandelari" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
              class="flex items-center gap-4 bg-white/3 border border-white/8 hover:border-white/15 transition-all rounded-xl px-5 py-5 group card-hover">
             <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center flex-shrink-0">
-              <i class="fab fa-github text-white text-2xl"></i>
+              <i class="fab fa-github text-white text-2xl" aria-hidden="true"></i>
             </div>
             <div>
               <div class="text-white font-semibold">GitHub</div>
-              <div class="text-gray-500 text-sm">github.com/GScandelari</div>
+              <div class="text-gray-400 text-sm">github.com/GScandelari</div>
             </div>
-            <i class="fas fa-arrow-up-right-from-square text-gray-600 group-hover:text-white transition-colors ml-auto text-sm"></i>
+            <i class="fas fa-arrow-up-right-from-square text-gray-500 group-hover:text-white transition-colors ml-auto text-sm" aria-hidden="true"></i>
           </a>
 
           <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
              class="flex items-center gap-4 bg-blue-900/10 border border-blue-500/10 hover:border-blue-500/25 transition-all rounded-xl px-5 py-5 group card-hover">
             <div class="w-12 h-12 bg-blue-600/10 rounded-xl flex items-center justify-center flex-shrink-0">
-              <i class="fab fa-linkedin text-blue-400 text-2xl"></i>
+              <i class="fab fa-linkedin text-blue-400 text-2xl" aria-hidden="true"></i>
             </div>
             <div>
               <div class="text-white font-semibold">LinkedIn</div>
-              <div class="text-gray-500 text-sm">Guilherme Stanke Scandelari</div>
+              <div class="text-gray-400 text-sm">Guilherme Stanke Scandelari</div>
             </div>
-            <i class="fas fa-arrow-up-right-from-square text-gray-600 group-hover:text-blue-400 transition-colors ml-auto text-sm"></i>
+            <i class="fas fa-arrow-up-right-from-square text-gray-500 group-hover:text-blue-400 transition-colors ml-auto text-sm" aria-hidden="true"></i>
           </a>
 
           <div class="bg-white/3 border border-white/8 rounded-2xl p-6 mt-2">
-            <p class="text-gray-500 text-sm leading-relaxed" data-i18n="contact.available.text">
-              Disponível para projetos freelance, consultoria e oportunidades full-time.
-              Respondo em até 24 horas.
+            <p class="text-gray-400 text-sm leading-relaxed" data-i18n="contact.available.text">
+              Atendo projetos pela GScandelari Dev &amp; Systems. Respondo em até 48 horas.
             </p>
             <div class="flex items-center gap-2 mt-4">
               <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
@@ -601,18 +626,18 @@
   <!-- ── FOOTER ─────────────────────────────────────────────── -->
   <footer class="border-t border-white/5 py-8">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span class="text-gray-600 text-sm" data-i18n="footer.rights">
-        © 2026 Guilherme Scandelari. Todos os direitos reservados. · OSS
+      <span class="text-gray-400 text-sm" data-i18n="footer.rights">
+        © 2026 GScandelari Dev &amp; Systems Ltda. Todos os direitos reservados. · OSS
       </span>
-      <div class="flex items-center gap-5 text-gray-600">
+      <div class="flex items-center gap-5 text-gray-400">
         <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
-           class="hover:text-white transition-colors text-lg"><i class="fab fa-github"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fab fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a>
         <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
-           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin"></i></a>
+           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a>
         <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
-           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp"></i></a>
+           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp" aria-hidden="true"></i><span class="sr-only">WhatsApp</span></a>
         <a href="mailto:scandelari.guilherme@hotmail.com"
-           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a>
       </div>
     </div>
   </footer>

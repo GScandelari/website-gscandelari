@@ -3,17 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  {% set canonicalUrl = page.url | cleanUrl | absoluteUrl(site.url) | encodeUri %}
+  {% set shareImage = ogImage or (site.url + site.ogImage) %}
   <title>{{ title }} | Guilherme Scandelari</title>
   <meta name="description" content="{{ description or site.description }}" />
   {% if keywords %}<meta name="keywords" content="{{ keywords }}" />{% endif %}
+  {% if noindex %}<meta name="robots" content="noindex" />{% else %}<link rel="canonical" href="{{ canonicalUrl }}" />{% endif %}
+  {% if pageType == 'post' and slug %}
+    {% for other in cmsPosts %}{% if other.slug == slug and other.locale != locale %}
+  <link rel="alternate" hreflang="{% if locale == 'en' %}en{% else %}pt-BR{% endif %}" href="{{ canonicalUrl }}" />
+  <link rel="alternate" hreflang="{% if other.locale == 'en' %}en{% else %}pt-BR{% endif %}" href="{{ site.url }}{% if other.locale == 'en' %}/en{% endif %}/blog/{{ other.slug }}" />
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/blog/{{ slug }}" />
+    {% endif %}{% endfor %}
+  {% endif %}
 
   <!-- Open Graph -->
   <meta property="og:title" content="{{ title }} | Guilherme Scandelari" />
   <meta property="og:description" content="{{ description or site.description }}" />
-  <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}" />
+  <meta property="og:url" content="{{ canonicalUrl }}" />
   <meta property="og:type" content="{% if pageType == 'post' %}article{% else %}website{% endif %}" />
-  <meta property="og:image" content="{{ ogImage or (site.url + '/imgs/logo.png') }}" />
+  <meta property="og:image" content="{{ shareImage }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="{{ site.company.name }}" />
+  <meta property="og:locale" content="{% if lang == 'en' %}en_US{% else %}pt_BR{% endif %}" />
   <meta property="og:site_name" content="{{ site.title }}" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ title }} | Guilherme Scandelari" />
+  <meta name="twitter:description" content="{{ description or site.description }}" />
+  <meta name="twitter:image" content="{{ shareImage }}" />
+
+  {% if pageType == 'post' and not noindex %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ title | dump | safe }},
+    "description": {{ (description or site.description) | dump | safe }},
+    "inLanguage": "{% if lang == 'en' %}en{% else %}pt-BR{% endif %}",
+    "datePublished": "{{ (date or page.date) | isoDate }}",
+    "dateModified": "{{ (updated or date or page.date) | isoDate }}",
+    "mainEntityOfPage": "{{ canonicalUrl }}",
+    "image": "{{ shareImage }}",
+    "author": { "@type": "Person", "@id": "{{ site.url }}/#guilherme", "name": "{{ site.author.name }}", "url": "{{ site.url }}/" },
+    "publisher": { "@type": "Organization", "@id": "{{ site.url }}/#empresa", "name": "{{ site.company.name }}", "url": "{{ site.url }}/" }
+  }
+  </script>
+  {% endif %}
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1G1Q9SPLJQ"></script>
@@ -35,11 +73,13 @@
 
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} Blog" href="/blog/feed.xml">
 
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link rel="stylesheet" href="/css/tailwind.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" media="print" onload="this.media='all'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     html { scroll-behavior: smooth; }
@@ -81,7 +121,7 @@
       width: 80%;
       max-width: 800px;
       height: 80%;
-      background-image: url('/imgs/logo.png');
+      background-image: url('/imgs/logo.webp');
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;
@@ -291,7 +331,7 @@
         <a href="/carreira" class="nav-link hover:text-white transition-colors" data-i18n="nav.career">Carreira</a>
         <a href="/formacao" class="nav-link hover:text-white transition-colors" data-i18n="nav.education">Formação</a>
         <a href="/#projetos" class="nav-link hover:text-white transition-colors" data-i18n="nav.projects">Projetos</a>
-        <a href="/blog/" class="nav-link hover:text-white transition-colors{% if page.url and '/blog' in page.url %} text-white{% endif %}" data-i18n="nav.blog">Blog</a>
+        <a href="/blog" class="nav-link hover:text-white transition-colors{% if page.url and '/blog' in page.url %} text-white{% endif %}" data-i18n="nav.blog">Blog</a>
         <a href="/#contato" class="nav-link hover:text-white transition-colors" data-i18n="nav.contact">Contato</a>
       </div>
       <div class="flex items-center gap-3">
@@ -309,18 +349,18 @@
 
   <footer class="border-t border-white/5 py-8">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span class="text-gray-600 text-sm" data-i18n="footer.rights.short">
-        © 2026 Guilherme Scandelari. Todos os direitos reservados.
+      <span class="text-gray-400 text-sm" data-i18n="footer.rights.short">
+        © 2026 GScandelari Dev & Systems Ltda. Todos os direitos reservados.
       </span>
-      <div class="flex items-center gap-5 text-gray-600">
+      <div class="flex items-center gap-5 text-gray-400">
         <a href="https://github.com/GScandelari" target="_blank" rel="noopener noreferrer"
-           class="hover:text-white transition-colors text-lg"><i class="fab fa-github"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fab fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a>
         <a href="https://www.linkedin.com/in/guilherme-stanke-scandelari/?locale=pt-BR" target="_blank" rel="noopener noreferrer"
-           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin"></i></a>
+           class="hover:text-blue-400 transition-colors text-lg"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a>
         <a href="https://wa.me/5541985154041" target="_blank" rel="noopener noreferrer"
-           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp"></i></a>
+           class="hover:text-green-400 transition-colors text-lg"><i class="fab fa-whatsapp" aria-hidden="true"></i><span class="sr-only">WhatsApp</span></a>
         <a href="mailto:scandelari.guilherme@hotmail.com"
-           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope"></i></a>
+           class="hover:text-white transition-colors text-lg"><i class="fas fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a>
       </div>
     </div>
   </footer>
